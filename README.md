@@ -1,4 +1,4 @@
-# 🧬 Shame-SaMa · Experimental Carbon-Based Model｜实验性碳基小模型
+# 🧬 Shame-SaMa · Experimental Carbon-Based Model
 
 <p align="center">
   <img src="https://img.shields.io/badge/Architecture-Carbon%20Based-6DA55F?style=for-the-badge" />
