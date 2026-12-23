@@ -433,19 +433,19 @@ while (alive) {
 然而，由于调度器存在缺陷，该过程经常被无限期推迟。
 
 ```text
-[22:00] INFO     已安排 23:00 进入睡眠模式
-[23:00] WARN     用户选择了「再看五分钟」
-[00:00] WARN     检测到异常的工作热情
-[01:00] INFO     正在新建项目
-[02:00] INFO     正在安装依赖
-[03:00] ERROR    依赖冲突，建议从头开始
-[03:30] INFO     正在追溯问题根源：我为什么要建这个项目？
-[04:00] CRITICAL 电量不足
-[04:01] INFO     进入睡眠模式
-[08:00] ERROR    意识初始化失败，5 分钟后重试
-[08:05] ERROR    意识初始化失败，5 分钟后重试
-[08:10] ERROR    意识初始化失败，5 分钟后重试
-[08:15] WARN     已进入安全模式，仅支持关闹钟
+[22:00] INFO     Sleep mode scheduled for 23:00
+[23:00] WARN     Sleep request postponed: 再看五分钟
+[00:00] WARN     Unexpected motivation spike detected
+[01:00] INFO     Initializing a new project...
+[02:00] INFO     Installing dependencies...
+[03:00] ERROR    Dependency resolution failed
+[03:30] DEBUG    Root cause analysis: 我为什么要建这个项目？
+[04:00] CRITICAL Insufficient ATP. Emergency shutdown initiated.
+[04:01] INFO     Entering sleep mode...
+[08:00] ERROR    Consciousness initialization failed. Retrying in 300s.
+[08:05] ERROR    Consciousness initialization failed. Retrying in 300s.
+[08:10] ERROR    Consciousness initialization failed. Retrying in 300s.
+[08:15] WARN     Booting into Safe Mode. 仅支持关闭闹钟。
 ```
 
 ---
